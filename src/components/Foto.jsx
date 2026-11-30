@@ -1,6 +1,5 @@
 import { useState } from 'react'
 
-// Menampilkan foto asli. Jika file belum ada, tampil foto dummy.
 export default function Foto({ src, alt, className = '', posisiLabel = 'items-center' }) {
   const [srcGagal, setSrcGagal] = useState(null)
 

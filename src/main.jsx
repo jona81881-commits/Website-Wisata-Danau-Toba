@@ -7,7 +7,7 @@ import './index.css'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* useTransitions={false} agar kotak pencarian tidak melompat saat mengetik */}
-    <BrowserRouter useTransitions={false}>
+        <BrowserRouter basename={import.meta.env.BASE_URL} useTransitions={false}>
       <App />
     </BrowserRouter>
   </StrictMode>,

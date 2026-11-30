@@ -27,7 +27,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 bg-paper/95 shadow-sm backdrop-blur">
       <nav className="wadah flex h-18 items-center justify-between">
         <Link to="/" onClick={tutupMenu} className="flex items-center gap-2">
-          <img src="/favicon.svg" alt="" className="size-10" />
+        <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-10" />
           <span>
             <span className="block font-judul text-lg font-bold leading-tight text-primary">{SITUS.nama}</span>
             <span className="block text-[0.65rem] text-ink/60">{SITUS.slogan}</span>
